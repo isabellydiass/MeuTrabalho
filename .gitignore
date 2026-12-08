@@ -1,0 +1,16 @@
+.build/
+dist/
+.DS_Store
+.swiftpm/
+
+# Generated bundles, archives, and local runtime data
+*.app/
+*.zip
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+attachments/
+.env
+.env.*
+qa/test-results.txt
